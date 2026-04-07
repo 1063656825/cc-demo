@@ -1,0 +1,29 @@
+{
+  "name": "mt-claude-code",
+  "version": "1.0.0",
+  "description": "MT Claude Code CLI — A customized Claude Code CLI",
+  "type": "module",
+  "bin": {
+    "mt-claude": "cli.js"
+  },
+  "files": [
+    "cli.js"
+  ],
+  "scripts": {
+    "postinstall": "node -e \"const fs=require('fs');fs.chmodSync(require('path').join(__dirname,'cli.js'),0o755);\""
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "keywords": [
+    "claude",
+    "ai",
+    "cli",
+    "anthropic",
+    "mt-claude-code"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

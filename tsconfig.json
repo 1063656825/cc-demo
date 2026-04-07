@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ESNext"],
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "paths": {
+      "src/*": ["./src/*"],
+      "color-diff-napi": ["./src/native-ts/color-diff/index.ts"],
+      "@ant/claude-for-chrome-mcp": ["./src/_stubs/claude-for-chrome-mcp.ts"]
+    },
+    "baseUrl": "."
+  },
+  "include": ["src/**/*"]
+}

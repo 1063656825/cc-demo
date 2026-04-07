@@ -1,0 +1,6 @@
+[bundle]
+# Path alias: resolve "src/xxx" to "./src/xxx"
+[bundle.alias]
+"src" = "./src"
+"@ant/claude-for-chrome-mcp" = "./src/_stubs/claude-for-chrome-mcp.ts"
+"color-diff-napi" = "./src/native-ts/color-diff/index.ts"
