@@ -12,6 +12,7 @@
   ],
   "scripts": {
     "start": "bun run dist/cli.js",
+    "start:headless": "bun run dist/cli.js -p \"say hello\"",
     "dev": "bun --define 'MACRO.VERSION=\"1.0.0\"' --define 'MACRO.COMMIT_HASH=\"dev\"' src/entrypoints/cli.tsx",
     "build": "bun build src/entrypoints/cli.tsx --outfile dist/cli.js --target bun --define 'MACRO.VERSION=\"1.0.0\"' --define 'MACRO.COMMIT_HASH=\"dev\"' && { printf '#!/usr/bin/env bun\\n'; cat dist/cli.js; } > dist/cli.js.tmp && mv dist/cli.js.tmp dist/cli.js && chmod +x dist/cli.js",
     "build:watch": "bun build src/entrypoints/cli.tsx --outfile dist/cli.js --target bun --define 'MACRO.VERSION=\"1.0.0\"' --define 'MACRO.COMMIT_HASH=\"dev\"' --watch",
